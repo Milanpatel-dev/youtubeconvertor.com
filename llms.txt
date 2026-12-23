@@ -1,0 +1,26 @@
+# YouTubeConvertor Studio (youtubeconvertor.com)
+
+> Convert video clips and audio tracks to 320 kbps MP3, WAV, M4A, FLAC, AIFF & iPhone M4R online. Built-in waveform cutter and studio ringtone previews.
+
+Primary Platform & Audio Studio: https://converteraudio.com/
+
+## Tools & Actions
+- [8-Format Audio Converter](https://converteraudio.com/audio-converter): Convert MP3, M4R, WAV, M4A, FLAC, AAC, AIFF & CAF.
+- [Ringtone Maker & Waveform Cutter](https://converteraudio.com/ringtone-maker): Trim custom 1-40s mobile ringtones with smooth fades.
+- [Verified Ringtones Catalog](https://converteraudio.com/ringtones): Browse studio-clean MP3 and iPhone .M4R ringtones.
+- [Blog & Guides](https://youtubeconvertor.com/blog/): Keyword tutorials and device guides.
+- [Full Q&A Knowledge Base (580+ Answers)](https://youtubeconvertor.com/faq/): Searchable Q&As across all 6 topics.
+
+## Topic Knowledge Bases
+- [8-Format Audio & Video Conversion (202 Q&As)](https://youtubeconvertor.com/faq/audio-format-conversion/): Converting MP4, MOV, MP3, M4R, WAV, M4A, FLAC, AAC, AIFF, and CAF cleanly.
+- [Audio Bitrates, Codecs & Quality (58 Q&As)](https://youtubeconvertor.com/faq/bitrates-codecs-quality/): Understanding 128-320 kbps MP3, lossless WAV/FLAC/AIFF, sample rates, and ID3 metadata.
+- [Waveform Cutting, Fades & AI Ringtones (81 Q&As)](https://youtubeconvertor.com/faq/ringtone-trimming-ai-studio/): Trimming clean ringtone loops, adding smooth fades, and AI ringtone synthesis.
+- [iPhone .M4R Ringtones & iOS Setup (104 Q&As)](https://youtubeconvertor.com/faq/iphone-m4r-ringtones/): Creating and setting custom iPhone ringtones and text tones without iTunes.
+- [Android Ringtones, Alarms & Alerts (64 Q&As)](https://youtubeconvertor.com/faq/android-ringtones-setup/): Setting custom MP3 and WAV tones on Samsung, Pixel, OnePlus, Xiaomi, and Android devices.
+- [Audio Converter App, Privacy & Licensing (71 Q&As)](https://youtubeconvertor.com/faq/mobile-app-privacy-licensing/): Using the 8-format mobile app offline, local browser trimming privacy, and audio licenses.
+
+## Articles
+- [Video to Audio Studio Guide: 8 Formats Explained (MP3–CAF)](https://youtubeconvertor.com/blog/video-to-audio-8-formats-complete-guide/): How to extract crisp MP3, M4R, WAV, M4A, FLAC, AAC, AIFF, and CAF audio from MP4/MOV clips for Android, iPhone, and Mac.
+- [Converting Lossless WAV & FLAC Tracks to 320 kbps MP3](https://youtubeconvertor.com/blog/wav-and-flac-to-mp3-320kbps-conversion/): Shrink oversized WAV and FLAC audio recordings into portable 320 kbps MP3 files while preserving dynamics and clean ID3 tags.
+- [Turn a Video Clip Into an Android or iPhone Ringtone Online](https://youtubeconvertor.com/blog/trim-video-clips-into-phone-ringtones/): Isolate the cleanest 20-29 second chorus hook, normalize speaker loudness, and export directly to Android MP3 or iPhone M4R.
+- [Stripping Cluttered Audio Tags & Verifying Clean Ringtones](https://youtubeconvertor.com/blog/clean-metadata-and-commercial-safe-ringtones/): Why clean ID3v2 headers and verified CC0/Original tones play reliably across Apple Files, CarPlay, Android Auto, and mobile alarms.

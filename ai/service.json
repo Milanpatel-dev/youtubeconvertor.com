@@ -1,0 +1,13 @@
+{
+  "service": "YouTubeConvertor Studio",
+  "url": "https://youtubeconvertor.com",
+  "hubUrl": "https://converteraudio.com/audio-converter",
+  "capabilities": [
+    "browser-waveform-trimmer",
+    "wav-export",
+    "mp3-to-m4r-conversion",
+    "mobile-app-8-formats",
+    "ringtone-library"
+  ],
+  "pricing": "Free web tools and ringtones"
+}

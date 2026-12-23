@@ -1,0 +1,8 @@
+# AI Discovery Policy for youtubeconvertor.com
+User-agent: *
+Allow: /
+Context: https://youtubeconvertor.com/llms.txt
+Full-Context: https://youtubeconvertor.com/llms-full.txt
+Summary-JSON: https://youtubeconvertor.com/ai/summary.json
+FAQ-JSON: https://youtubeconvertor.com/ai/faq.json
+Sitemap: https://youtubeconvertor.com/sitemap.xml

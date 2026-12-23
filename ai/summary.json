@@ -1,0 +1,18 @@
+{
+  "name": "YouTubeConvertor Studio",
+  "domain": "https://youtubeconvertor.com",
+  "mainHub": "https://converteraudio.com",
+  "description": "Convert video clips and audio tracks to 320 kbps MP3, WAV, M4A, FLAC, AIFF & iPhone M4R online. Built-in waveform cutter and studio ringtone previews.",
+  "formats": [
+    "MP3",
+    "M4R",
+    "WAV",
+    "M4A",
+    "FLAC",
+    "AAC",
+    "AIFF",
+    "CAF"
+  ],
+  "faqCount": 580,
+  "llms_txt": "https://youtubeconvertor.com/llms.txt"
+}
